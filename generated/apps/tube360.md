@@ -4,7 +4,7 @@
 
 Check the source, version and hash. The badge links here for a reason.
 
-Status calculated on **2026-11-26** from the recorded data; not live upstream monitoring.
+Status calculated on **2026-12-05** from the recorded data; not live upstream monitoring.
 
 ![Revive360 Official](../badges/tube360.svg)
 
@@ -14,33 +14,33 @@ Repository: https://github.com/revive360/tube360
 
 Owner: PedroHenrique0713. License: MIT. Membership is not a badge.
 
-## Reviewed release (2026-11-26)
+## Reviewed release (2026-12-05)
 
-Version: **v0.3.3**. Reviewer: **PedroHenrique0713**.
+Version: **v0.4.1**. Reviewer: **PedroHenrique0713**.
 
 Founder self-review exception: **true**.
 
-Source commit: `092607e71f24ae6211c20e1f094194498b7621b7`
+Source commit: `0a2b75b8dac07b5c83373b42dd191c2f37855ebe`
 
-SHA-256: `095f2b806a492a7cd29d3d6694aaca079fc4adb5da1aacf166b5c90e1465af9f`
+SHA-256: `b17c4c033771ffb7f684d4bcbd43b06990e11fd0a23397e7879e3eb05988a265`
 
-Author/CI artifact: https://github.com/revive360/tube360/releases/download/v0.3.3/tube360-v0.3.3-xbox360.zip
+Author/CI artifact: https://github.com/revive360/tube360/releases/download/v0.4.1/tube360-v0.4.1-xbox360.zip
 
-Build producer: **org-ci**. Review evidence: https://github.com/revive360/catalog/issues/1
+Build producer: **org-ci**. Review evidence: https://github.com/revive360/catalog/issues/4
 
-Real-console result: **passed**. Record: https://github.com/revive360/catalog/issues/1
+Real-console result: **passed**. Record: https://github.com/revive360/catalog/issues/4
 
-ci_run_url: https://github.com/revive360/tube360/actions/runs/45916404405
+ci_run_url: https://github.com/revive360/tube360/actions/runs/47530562261
 
-attestation_url: https://github.com/revive360/tube360/attestations/72888615
+attestation_url: https://github.com/revive360/tube360/attestations/76839695
 
 ## Current recorded release
 
-Version: **v0.3.3**
+Version: **v0.4.1**
 
-Source commit: `092607e71f24ae6211c20e1f094194498b7621b7`
+Source commit: `0a2b75b8dac07b5c83373b42dd191c2f37855ebe`
 
-SHA-256: `095f2b806a492a7cd29d3d6694aaca079fc4adb5da1aacf166b5c90e1465af9f`
+SHA-256: `b17c4c033771ffb7f684d4bcbd43b06990e11fd0a23397e7879e3eb05988a265`
 
 ## Scope and user risk
 

@@ -8,28 +8,28 @@
   "license": "MIT",
   "example": false,
   "current": {
-    "version": "v0.3.3",
-    "source_commit": "092607e71f24ae6211c20e1f094194498b7621b7",
-    "sha256": "095f2b806a492a7cd29d3d6694aaca079fc4adb5da1aacf166b5c90e1465af9f",
-    "artifact_url": "https://github.com/revive360/tube360/releases/download/v0.3.3/tube360-v0.3.3-xbox360.zip"
+    "version": "v0.4.1",
+    "source_commit": "0a2b75b8dac07b5c83373b42dd191c2f37855ebe",
+    "sha256": "b17c4c033771ffb7f684d4bcbd43b06990e11fd0a23397e7879e3eb05988a265",
+    "artifact_url": "https://github.com/revive360/tube360/releases/download/v0.4.1/tube360-v0.4.1-xbox360.zip"
   },
   "review": {
     "reviewer": "PedroHenrique0713",
-    "reviewed_on": "2026-11-26",
+    "reviewed_on": "2026-12-05",
     "release": {
-      "version": "v0.3.3",
-      "source_commit": "092607e71f24ae6211c20e1f094194498b7621b7",
-      "sha256": "095f2b806a492a7cd29d3d6694aaca079fc4adb5da1aacf166b5c90e1465af9f",
-      "artifact_url": "https://github.com/revive360/tube360/releases/download/v0.3.3/tube360-v0.3.3-xbox360.zip"
+      "version": "v0.4.1",
+      "source_commit": "0a2b75b8dac07b5c83373b42dd191c2f37855ebe",
+      "sha256": "b17c4c033771ffb7f684d4bcbd43b06990e11fd0a23397e7879e3eb05988a265",
+      "artifact_url": "https://github.com/revive360/tube360/releases/download/v0.4.1/tube360-v0.4.1-xbox360.zip"
     },
     "self_review_exception": true,
     "builder": "org-ci",
-    "evidence_url": "https://github.com/revive360/catalog/issues/1",
-    "ci_run_url": "https://github.com/revive360/tube360/actions/runs/45916404405",
-    "attestation_url": "https://github.com/revive360/tube360/attestations/72888615",
+    "evidence_url": "https://github.com/revive360/catalog/issues/4",
+    "ci_run_url": "https://github.com/revive360/tube360/actions/runs/47530562261",
+    "attestation_url": "https://github.com/revive360/tube360/attestations/76839695",
     "console": {
       "result": "passed",
-      "record_url": "https://github.com/revive360/catalog/issues/1"
+      "record_url": "https://github.com/revive360/catalog/issues/4"
     }
   }
 }
