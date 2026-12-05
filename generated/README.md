@@ -4,7 +4,7 @@ Meet the apps. Check the record before you run anything.
 
 **Includes explicitly marked demonstration entries.**
 
-Generated for 2026-11-26. Check the linked record, not a copied image.
+Generated for 2026-12-05. Check the linked record, not a copied image.
 
 Status is based on manually maintained data. Membership alone is not a badge.
 
