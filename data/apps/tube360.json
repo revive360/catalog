@@ -5,31 +5,31 @@
   "tier": "project",
   "repository": "https://github.com/revive360/tube360",
   "owner": "PedroHenrique0713",
-  "license": "MIT",
+  "license": "PolyForm-Strict-1.0.0 (MIT up to v0.4.1)",
   "example": false,
   "current": {
-    "version": "v0.4.1",
-    "source_commit": "0a2b75b8dac07b5c83373b42dd191c2f37855ebe",
-    "sha256": "b17c4c033771ffb7f684d4bcbd43b06990e11fd0a23397e7879e3eb05988a265",
-    "artifact_url": "https://github.com/revive360/tube360/releases/download/v0.4.1/tube360-v0.4.1-xbox360.zip"
+    "version": "v0.4.5",
+    "source_commit": "b1fc509541ca1df2c7a301dc77f6bd4f40dd7c12",
+    "sha256": "def7e88b96c5dd25efd597c9b52ad9a7b7007c92cdd9aaedc512fff51be7d502",
+    "artifact_url": "https://github.com/revive360/tube360/releases/download/v0.4.5/tube360-v0.4.5-xbox360.zip"
   },
   "review": {
     "reviewer": "PedroHenrique0713",
-    "reviewed_on": "2026-12-05",
+    "reviewed_on": "2026-12-18",
     "release": {
-      "version": "v0.4.1",
-      "source_commit": "0a2b75b8dac07b5c83373b42dd191c2f37855ebe",
-      "sha256": "b17c4c033771ffb7f684d4bcbd43b06990e11fd0a23397e7879e3eb05988a265",
-      "artifact_url": "https://github.com/revive360/tube360/releases/download/v0.4.1/tube360-v0.4.1-xbox360.zip"
+      "version": "v0.4.5",
+      "source_commit": "b1fc509541ca1df2c7a301dc77f6bd4f40dd7c12",
+      "sha256": "def7e88b96c5dd25efd597c9b52ad9a7b7007c92cdd9aaedc512fff51be7d502",
+      "artifact_url": "https://github.com/revive360/tube360/releases/download/v0.4.5/tube360-v0.4.5-xbox360.zip"
     },
     "self_review_exception": true,
     "builder": "org-ci",
-    "evidence_url": "https://github.com/revive360/catalog/issues/4",
-    "ci_run_url": "https://github.com/revive360/tube360/actions/runs/47530562261",
-    "attestation_url": "https://github.com/revive360/tube360/attestations/76839695",
+    "evidence_url": "https://github.com/revive360/catalog/issues/6",
+    "ci_run_url": "https://github.com/revive360/tube360/actions/runs/50297872610",
+    "attestation_url": "https://github.com/revive360/tube360/attestations/83459962",
     "console": {
       "result": "passed",
-      "record_url": "https://github.com/revive360/catalog/issues/4"
+      "record_url": "https://github.com/revive360/catalog/issues/6"
     }
   }
 }

@@ -4,7 +4,7 @@
 
 Check the source, version and hash. The badge links here for a reason.
 
-Status calculated on **2026-12-05** from the recorded data; not live upstream monitoring.
+Status calculated on **2026-12-18** from the recorded data; not live upstream monitoring.
 
 ![Revive360 Official](../badges/tube360.svg)
 
@@ -12,35 +12,35 @@ Native YouTube app for the Xbox 360: browse, search, play up to 1080p30, YouTube
 
 Repository: https://github.com/revive360/tube360
 
-Owner: PedroHenrique0713. License: MIT. Membership is not a badge.
+Owner: PedroHenrique0713. License: PolyForm\-Strict\-1\.0\.0 \(MIT up to v0\.4\.1\). Membership is not a badge.
 
-## Reviewed release (2026-12-05)
+## Reviewed release (2026-12-18)
 
-Version: **v0.4.1**. Reviewer: **PedroHenrique0713**.
+Version: **v0.4.5**. Reviewer: **PedroHenrique0713**.
 
 Founder self-review exception: **true**.
 
-Source commit: `0a2b75b8dac07b5c83373b42dd191c2f37855ebe`
+Source commit: `b1fc509541ca1df2c7a301dc77f6bd4f40dd7c12`
 
-SHA-256: `b17c4c033771ffb7f684d4bcbd43b06990e11fd0a23397e7879e3eb05988a265`
+SHA-256: `def7e88b96c5dd25efd597c9b52ad9a7b7007c92cdd9aaedc512fff51be7d502`
 
-Author/CI artifact: https://github.com/revive360/tube360/releases/download/v0.4.1/tube360-v0.4.1-xbox360.zip
+Author/CI artifact: https://github.com/revive360/tube360/releases/download/v0.4.5/tube360-v0.4.5-xbox360.zip
 
-Build producer: **org-ci**. Review evidence: https://github.com/revive360/catalog/issues/4
+Build producer: **org-ci**. Review evidence: https://github.com/revive360/catalog/issues/6
 
-Real-console result: **passed**. Record: https://github.com/revive360/catalog/issues/4
+Real-console result: **passed**. Record: https://github.com/revive360/catalog/issues/6
 
-ci_run_url: https://github.com/revive360/tube360/actions/runs/47530562261
+ci_run_url: https://github.com/revive360/tube360/actions/runs/50297872610
 
-attestation_url: https://github.com/revive360/tube360/attestations/76839695
+attestation_url: https://github.com/revive360/tube360/attestations/83459962
 
 ## Current recorded release
 
-Version: **v0.4.1**
+Version: **v0.4.5**
 
-Source commit: `0a2b75b8dac07b5c83373b42dd191c2f37855ebe`
+Source commit: `b1fc509541ca1df2c7a301dc77f6bd4f40dd7c12`
 
-SHA-256: `b17c4c033771ffb7f684d4bcbd43b06990e11fd0a23397e7879e3eb05988a265`
+SHA-256: `def7e88b96c5dd25efd597c9b52ad9a7b7007c92cdd9aaedc512fff51be7d502`
 
 ## Scope and user risk
 
